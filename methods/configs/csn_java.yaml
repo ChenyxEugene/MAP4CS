@@ -1,0 +1,20 @@
+name: csn_java_code_search
+task_type: natural_language_to_code
+language: java
+format: json_array
+splits:
+  train: csn_java_code_search_train
+  valid: csn_java_code_search_valid
+  test: csn_java_code_search_test
+field_map:
+  sample_id: query_id
+  query: code
+  code: query
+  query_id: code_id
+  code_id: query_id
+metadata_fields: [title, score]
+notes: >-
+  The COIR-exported source uses `query` for the full Java function and `code`
+  for its natural-language documentation. The canonical adapter intentionally
+  swaps those source fields so query means natural language and code means code.
+

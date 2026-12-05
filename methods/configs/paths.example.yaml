@@ -1,0 +1,18 @@
+storage:
+  canonical_root: ./workspace/canonical
+  cache_root: ./workspace/cache
+  run_root: ./workspace/runs
+
+datasets:
+  csn_java_code_search_train: /path/to/CodeSearchNet-java_train.json
+  csn_java_code_search_valid: /path/to/CodeSearchNet-java_valid.json
+  csn_java_code_search_test: /path/to/CodeSearchNet-java_test.json
+  query4code_train: /path/to/Query4Code.jsonl
+
+models:
+  unixcoder_base: /path/to/unixcoder-base
+  gte_base: /path/to/gte-base-en-v1.5
+  qwen3_embedding_06b: /path/to/Qwen3-Embedding-0.6B
+
+tools:
+  tree_sitter_library: /path/to/my-languages.so

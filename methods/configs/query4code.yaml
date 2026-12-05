@@ -1,0 +1,12 @@
+name: query4code
+task_type: natural_language_to_code
+language: python
+format: jsonl
+splits:
+  train: query4code_train
+field_map:
+  query: query
+  code: code
+metadata_fields: []
+notes: The source has no stable IDs; canonical IDs are content-derived SHA-256 IDs.
+

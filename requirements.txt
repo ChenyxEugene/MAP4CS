@@ -1,0 +1,6 @@
+numpy>=1.26
+PyYAML>=6.0
+torch>=2.1
+transformers>=4.40
+sentence-transformers>=3.0
+tree-sitter>=0.20

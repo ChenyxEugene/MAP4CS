@@ -1,0 +1,31 @@
+models:
+  unixcoder_base:
+    path_key: unixcoder_base
+    family: unixcoder
+    backend: transformers
+    trust_remote_code: false
+    max_sequence_length: 512
+    pooling: mean
+    padding_side: right
+    query_template: "{text}"
+    code_template: "{text}"
+  gte_base:
+    path_key: gte_base
+    family: sentence_transformer
+    backend: transformers
+    trust_remote_code: true
+    max_sequence_length: 512
+    pooling: cls
+    padding_side: right
+    query_template: "{text}"
+    code_template: "{text}"
+  qwen3_embedding_06b:
+    path_key: qwen3_embedding_06b
+    family: sentence_transformer
+    backend: transformers
+    trust_remote_code: true
+    max_sequence_length: 512
+    pooling: last_token
+    padding_side: left
+    query_template: "Instruct: Given a natural language query, retrieve the relevant code that implements the requested functionality\nQuery:{text}"
+    code_template: "{text}"
